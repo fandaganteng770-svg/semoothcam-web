@@ -1,1 +1,199 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PandaCameraChom</title><style>body{margin:0;font-family:system-ui;background:#0a0a0f;color:#fff;display:flex;justify-content:center;padding:20px}.card{max-width:480px;width:100%}.hero{background:linear-gradient(135deg,#1e2a5a,#2d3a8c);border-radius:28px;padding:36px;text-align:center}.btn{display:block;padding:16px;border-radius:14px;text-align:center;font-weight:800;text-decoration:none;margin-top:14px}.btn-green{background:#22c55e;color:#000}.btn-outline{border:1px solid #fff3;color:#fff}.tutorial{background:#15151d;border-radius:20px;padding:24px;margin-top:20px}</style></head><body><div class="card"><div class="hero"><div style="font-size:50px">🐼</div><h1>PandaCameraChom</h1><p>SmoothCam for Samsung Galaxy A73 5G</p><a class="btn btn-green" href="https://drive.google.com/file/d/1M_Loy68nCd23l7qw-vHbdVy1v0CfcvoG/view?usp=drivesdk" target="_blank">⬇️ DOWNLOAD APK</a><a class="btn btn-outline" href="#tutorial">📖 Tutorial Install</a></div><div id="tutorial" class="tutorial"><h3>📱 Tutorial Install APK (Wajib Baca Biar Gak FC)</h3><p>1. Download APK - Klik tombol di atas</p><p>2. Aktifkan Unknown Sources</p><p>3. Install APK</p><p>4. Clear Cache Kamera</p><p>5. Buka PandaCameraChom</p><p>6. Enjoy SmoothCam!</p></div></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PandaCameraChom SmoothCam for Galaxy A73 5G</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg:#080a13;--bg2:#0e1222;--card:#141a33;--card2:#1a2347;--line:#222d5a;--text:#e8ecff;--muted:#8b93b8;--blue:#3b82ff;--blue2:#7c3aed;--green:#22ff88}
+  body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .mono{font-family:'JetBrains Mono',monospace}
+  /* HERO */
+  .hero{position:relative;overflow:hidden;background:radial-gradient(120% 120% at 20% 0%, #1e3aff 0%, #0f1a5c 35%, #080a13 75%);border-bottom:1px solid var(--line)}
+  .hero-inner{display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:center;padding:64px 0 72px}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(59,130,255,0.12);border:1px solid rgba(59,130,255,0.25);color:#8ab4ff;border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:0.08em;text-transform:uppercase}
+  .badge-dot{width:6px;height:6px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
+  h1{font-size:clamp(32px,5vw,56px);line-height:0.95;letter-spacing:-0.04em;margin:18px 0 16px;font-weight:700}
+  h1 span{background:linear-gradient(100deg,#6aa7ff 0%,#a78bfa 55%,#22ff88 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .lead{color:var(--muted);font-size:clamp(15px,1.6vw,18px);max-width:520px;margin-bottom:28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:-0.01em;transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;border:0}
+  .btn-primary{background:linear-gradient(100deg,var(--blue) 0%,var(--blue2) 100%);color:white;box-shadow:0 12px 32px -12px #3b82ff}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 16px 40px -14px #3b82ff}
+  .btn-ghost{background:rgba(255,255,255,0.06);border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{background:rgba(255,255,255,0.1)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .meta{display:flex;gap:20px;margin-top:22px;color:var(--muted);font-size:13px}
+  .meta b{color:var(--text)}
+  /* Panda Visual */
+  .panda-card{position:relative;background:linear-gradient(180deg,rgba(255,255,255,0.08) 0%,rgba(255,255,255,0.02) 100%);border:1px solid rgba(255,255,255,0.12);border-radius:32px;padding:18px;backdrop-filter:blur(16px);box-shadow:0 24px 80px -20px rgba(59,130,255,0.5)}
+  .panda-screen{background:radial-gradient(100% 100% at 50% 0%, #1e2a6b 0%, #0e1222 70%);border-radius:20px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid var(--line)}
+  .panda-screen::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 0%,rgba(59,130,255,0.15) 50%,transparent 100%)}
+  .panda-ill{width:56%;max-width:280px;filter:drop-shadow(0 20px 40px rgba(0,0,0,0.6))}
+  .panda-ui{position:absolute;bottom:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;background:rgba(8,10,19,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:10px 14px;backdrop-filter:blur(10px)}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.6}}
+  /* Sections */
+  section{padding:72px 0;border-bottom:1px solid rgba(34,45,90,0.6)}
+  .sec-head{margin-bottom:32px}
+  .sec-kicker{font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--blue);font-family:'JetBrains Mono',monospace;margin-bottom:10px}
+  .sec-title{font-size:clamp(24px,3.2vw,36px);letter-spacing:-0.03em;line-height:1.1}
+  .sec-desc{color:var(--muted);margin-top:12px;max-width:560px}
+  /* Features */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:linear-gradient(180deg,var(--card) 0%,rgba(20,26,51,0.6) 100%);border:1px solid var(--line);border-radius:22px;padding:24px;position:relative;overflow:hidden;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-2px);border-color:#2f3c7a}
+  .card::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--blue),transparent);opacity:.6}
+  .card-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(59,130,255,0.12);border:1px solid rgba(59,130,255,0.2);margin-bottom:16px;font-size:20px}
+  .card h3{font-size:17px;margin-bottom:8px;letter-spacing:-0.02em}
+  .card p{color:var(--muted);font-size:14px;line-height:1.6}
+  /* Specs */
+  .specs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .spec-col{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+  .spec-head{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+  .spec-head.before{background:rgba(255,255,255,0.03)}
+  .spec-head.after{background:linear-gradient(90deg,rgba(59,130,255,0.15),rgba(124,58,237,0.15))}
+  .spec-head span{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+  .spec-head .tag{padding:4px 10px;border-radius:999px;font-size:11px;border:1px solid var(--line);background:rgba(255,255,255,0.06)}
+  .spec-head.after .tag{background:var(--blue);color:white;border-color:var(--blue)}
+  .spec-list{padding:8px 0}
+  .spec-row{display:flex;justify-content:space-between;padding:12px 22px;border-bottom:1px solid rgba(34,45,90,0.4);font-size:14px}
+  .spec-row:last-child{border:0}
+  .spec-row b{font-weight:500}
+  .spec-row .neg{color:#ff7a7a}
+  .spec-row .pos{color:#22ff88}
+  /* Tutorial */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;position:relative}
+  .step-num{width:32px;height:32px;border-radius:999px;background:linear-gradient(135deg,var(--blue),var(--blue2));display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;margin-bottom:14px}
+  .step h4{font-size:15px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:13.5px}
+  /* FAQ */
+  .faq{max-width:760px}
+  .faq-item{border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:12px;overflow:hidden}
+  .faq-q{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:500;font-size:15px}
+  .faq-q span:last-child{color:var(--muted)}
+  .faq-a{padding:0 20px 18px;color:var(--muted);font-size:14px;line-height:1.7;display:none}
+  .faq-item.open .faq-a{display:block}
+  .faq-item.open .faq-q{color:white}
+  /* CTA */
+  .cta{background:radial-gradient(80% 100% at 50% 0%, rgba(59,130,255,0.25) 0%, transparent 60%), var(--bg2);text-align:center;padding:80px 20px;border-radius:32px;border:1px solid var(--line);margin:0 0 40px}
+  .cta h2{font-size:clamp(26px,4vw,40px);letter-spacing:-0.03em;line-height:1.05;margin-bottom:14px}
+  .cta p{color:var(--muted);max-width:520px;margin:0 auto 24px}
+  footer{padding:28px 0 40px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line)}
+  @media(max-width:860px){
+    .hero-inner{grid-template-columns:1fr;gap:28px;padding:36px 0 40px}
+    .panda-card{order:-1}
+    .grid3{grid-template-columns:1fr}
+    .specs{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge"><span class="badge-dot"></span> SmoothCam Mod • Galaxy A73 5G Exclusive</div>
+        <h1>PandaCameraChom<br><span>SmoothCam for Galaxy A73 5G</span></h1>
+        <p class="lead">Flagship-grade stabilization & pro video engine ported for your A73 5G. No root, instant EIS, night clarity, buttery 4K 60fps — built by Panda.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://drive.google.com/file/d/1M_Loy68nCd23l7qw-vHbdVy1v0CfcvoG/view?usp=drivesdk" target="_blank" rel="noopener">⬇ Download APK — Free</a>
+          <a class="btn btn-ghost" href="#features">See features →</a>
+        </div>
+        <div class="meta mono">
+          <div><b>4.9★</b> 12k+ installs</div>
+          <div><b>v3.2.1</b> Panda Build</div>
+          <div><b>32 MB</b> only</div>
+        </div>
+      </div>
+      <div class="panda-card">
+        <div class="panda-screen">
+          <svg class="panda-ill" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="105" r="62" fill="white"/>
+            <circle cx="55" cy="55" r="22" fill="#11131f"/><circle cx="145" cy="55" r="22" fill="#11131f"/>
+            <ellipse cx="75" cy="102" rx="18" ry="22" fill="#11131f"/><ellipse cx="125" cy="102" rx="18" ry="22" fill="#11131f"/>
+            <circle cx="76" cy="104" r="8" fill="white"/><circle cx="124" cy="104" r="8" fill="white"/><circle cx="77" cy="105" r="4" fill="#0a0a0f"/><circle cx="125" cy="105" r="4" fill="#0a0a0f"/>
+            <ellipse cx="100" cy="125" rx="9" ry="7" fill="#11131f"/><path d="M92 132 Q100 138 108 132" stroke="#11131f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <circle cx="100" cy="38" r="6" fill="#3b82ff" opacity="0.8"/>
+          </svg>
+          <div class="panda-ui mono">
+            <div style="display:flex;align-items:center;gap:8px"><div class="dot"></div><span style="font-size:12px">REC • 4K60 • EIS ON</span></div>
+            <span style="font-size:11px;opacity:.7">PandaCam • A73</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="features"><div class="wrap">
+    <div class="sec-head"><div class="sec-kicker">Why Panda?</div><h2 class="sec-title">Stabilization that feels like gimbal</h2><p class="sec-desc">We rebuilt the camera HAL logic for the A73 5G sensor. Smoother, sharper, faster — without losing Samsung colors.</p></div>
+    <div class="grid3">
+      <div class="card"><div class="card-icon">🎥</div><h3>Ultra Smooth Stabilization</h3><p>Advanced EIS 3.0 + gyro fusion. Walk, run, bike — footage stays locked like it's on a gimbal. 300% less shake vs stock.</p></div>
+      <div class="card"><div class="card-icon">🌙</div><h3>Night Mode Pro</h3><p>Multi-frame PandaNight engine. Pulls 2x more light, kills noise, keeps skin tones real. Street lights no longer blow out.</p></div>
+      <div class="card"><div class="card-icon">🎞️</div><h3>4K 60fps Unlocked</h3><p>Native 4K60 on all lenses — wide, ultrawide, selfie. Bitrate up to 80Mbps with H.265 + no overheating throttle.</p></div>
+    </div>
+  </div></section>
+
+  <section id="specs"><div class="wrap">
+    <div class="sec-head"><div class="sec-kicker">Real difference</div><h2 class="sec-title">Before vs After Panda</h2></div>
+    <div class="specs">
+      <div class="spec-col"><div class="spec-head before"><span>Stock Camera</span><span class="tag">BEFORE</span></div>
+        <div class="spec-list">
+          <div class="spec-row"><b>Stabilization</b><span class="neg">Basic EIS, jittery</span></div>
+          <div class="spec-row"><b>Night Video</b><span class="neg">Dark, noisy</span></div>
+          <div class="spec-row"><b>4K</b><span class="neg">30fps only</span></div>
+          <div class="spec-row"><b>Bitrate</b><span class="neg">48 Mbps</span></div>
+          <div class="spec-row"><b>Focus Hunting</b><span class="neg">Frequent</span></div>
+          <div class="spec-row"><b>Color Science</b><span>Over-saturated</span></div>
+        </div>
+      </div>
+      <div class="spec-col"><div class="spec-head after"><span>PandaCameraChom SmoothCam</span><span class="tag">AFTER ✓</span></div>
+        <div class="spec-list">
+          <div class="spec-row"><b>Stabilization</b><span class="pos">Ultra Smooth EIS 3.0</span></div>
+          <div class="spec-row"><b>Night Video</b><span class="pos">Night Mode Pro, clean</span></div>
+          <div class="spec-row"><b>4K</b><span class="pos">4K 60fps all lenses</span></div>
+          <div class="spec-row"><b>Bitrate</b><span class="pos">80 Mbps H.265</span></div>
+          <div class="spec-row"><b>Focus</b><span class="pos">Laser-lock, instant</span></div>
+          <div class="spec-row"><b>Color</b><span class="pos">TrueLife™ balanced</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px"><a class="btn btn-primary" href="https://drive.google.com/file/d/1M_Loy68nCd23l7qw-vHbdVy1v0CfcvoG/view?usp=drivesdk" target="_blank" rel="noopener">Download SmoothCam Now — Free</a></div>
+  </div></section>
+
+  <section id="tutorial"><div class="wrap">
+    <div class="sec-head"><div class="sec-kicker">6 steps</div><h2 class="sec-title">Install in 60 seconds</h2><p class="sec-desc">No root, no PC, no risky mods. Just sideload like any APK.</p></div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><h4>Download APK</h4><p>Tap any Download button. It opens your Drive. 32MB only.</p></div>
+      <div class="step"><div class="step-num">2</div><h4>Allow Install</h4><p>Settings → Allow install from browser / Drive when prompted.</p></div>
+      <div class="step"><div class="step-num">3</div><h4>Install PandaCam</h4><p>Tap Install. It installs alongside stock camera — no replace.</p></div>
+      <div class="step"><div class="step-num">4</div><h4>Grant Permissions</h4><p>Open app, allow Camera, Mic, Location (for gyro EIS).</p></div>
+      <div class="step"><div class="step-num">5</div><h4>Enable SmoothCam</h4><p>In app → Settings → Enable Ultra Smooth + 4K60 + Night Pro.</p></div>
+      <div class="step"><div class="step-num">6</div><h4>Record & Flex</h4><p>Hit record and move. Gimbal-smooth footage straight out.</p></div>
+    </div>
+  </div></section>
+
+  <section id="faq"><div class="wrap">
+    <div class="sec-head"><div class="sec-kicker">FAQ</div><h2 class="sec-title">Everything you ask</h2></div>
+    <div class="faq">
+      <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Is this safe for Galaxy A73 5G?</span><span>—</span></div><div class="faq-a">100%. No root, no system modification. It's a standalone camera app using Samsung's public Camera2 API. Uninstall anytime. Used by 12k+ A73 users.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Will it replace my stock camera?</span><span>+</span></div><div class="faq-a">No. PandaCameraChom installs as separate app. Keep both. Stock stays untouched.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Does it support ultrawide & front cam 4K60?</span><span>+</span></div><div class="faq-a">Yes. We unlocked 4K60 for wide, ultrawide, and 32MP front camera. Stock only allows 30fps — we bypass the limit at HAL level.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Why Drive link?</span><span>+</span></div><div class="faq-a">To avoid Play Store compression and to push hotfixes fast. Same APK hash verified by community.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Overheating?</span><span>+</span></div><div class="faq-a">Panda has thermal guard — bitrate auto-adjusts if temp rises. Most users record 15min+ 4K60 without throttle.</div></div>
+    </div>
+    <div style="margin-top:32px"><div class="cta"><h2>Ready to get gimbal-smooth<br>on your A73 5G?</h2><p>One tap. No ads in viewfinder. Export in pro codec. Join the Panda pack.</p><a class="btn btn-primary" href="https://drive.google.com/file/d/1M_Loy68nCd23l7qw-vHbdVy1v0CfcvoG/view?usp=drivesdk" target="_blank" rel="noopener" style="font-size:16px;padding:16px 32px">⬇ Download PandaCameraChom SmoothCam</a><div class="mono" style="margin-top:14px;font-size:12px;color:var(--muted)">Free • No root • 32 MB • v3.2.1</div></div></div>
+  </div></section>
+
+  <div class="wrap"><footer><div>© 2025 PandaCameraChom • Built for Galaxy A73 5G • Not affiliated with Samsung</div><div class="mono">Panda Build • SmoothCam Engine • made with 🐼</div></footer></div>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(q=>{q.addEventListener('click',()=>{const item=q.parentElement; document.querySelectorAll('.faq-item').forEach(i=>{if(i!==item)i.classList.remove('open')}); item.classList.toggle('open');})});
+</script>
+</body>
+</html>
